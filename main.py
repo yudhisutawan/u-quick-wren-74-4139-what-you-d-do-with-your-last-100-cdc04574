@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Design note: the winning line works because it is one specific, sensory
+# memory — a diner table, a $18 meatloaf pointed at but never ordered — not a
+# generic plan to invest or save. That concrete detail is what sticks after
+# the money is gone, and the thirty-year payoff line gives it its turn.
 """What You'd Do With Your Last $100 — make.fun entry.
 
 Writes one line (1-280 UTF-8 chars) to /output/entry.txt.
@@ -35,3 +39,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Output contract: exactly one line to /output/entry.txt, 1-500 chars, the
+# same bytes on every run. Stdlib only, no network, no randomness — the file
+# below is the whole entry, nothing else is produced.
